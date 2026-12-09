@@ -1,0 +1,58 @@
+{
+  "behavior": [
+    {
+      "candidate": "small224",
+      "format": "onnx_fp32",
+      "path": "/content/dms_v6_20261111_154904_201330/behavior/candidates/small224/model.onnx",
+      "checkpoint": "/content/dms_v6_20261111_154904_201330/behavior/candidates/small224/best.pt",
+      "imgsz": 224,
+      "validation_macro_f1": 0.7884162836732428,
+      "f1_drop": 0.0,
+      "acceptable": true
+    },
+    {
+      "candidate": "nano224",
+      "format": "onnx_fp32",
+      "path": "/content/dms_v6_20261111_154904_201330/behavior/candidates/nano224/model.onnx",
+      "checkpoint": "/content/dms_v6_20261111_154904_201330/behavior/candidates/nano224/best.pt",
+      "imgsz": 224,
+      "validation_macro_f1": 0.7341316150452503,
+      "f1_drop": 0.0,
+      "acceptable": true
+    }
+  ],
+  "vigilance": [
+    {
+      "candidate": "nano160",
+      "format": "onnx_fp32",
+      "path": "/content/dms_v6_20261111_154904_201330/vigilance/candidates/nano160/model.onnx",
+      "checkpoint": "/content/dms_v6_20261111_154904_201330/vigilance/candidates/nano160/best.pt",
+      "imgsz": 160,
+      "validation_macro_f1": 1.0,
+      "f1_drop": 0.0,
+      "acceptable": true
+    }
+  ],
+  "yawn": [
+    {
+      "candidate": "nano224",
+      "format": "onnx_fp32",
+      "path": "/content/dms_v6_20261111_154904_201330/yawn/candidates/nano224/model.onnx",
+      "checkpoint": "/content/dms_v6_20261111_154904_201330/yawn/candidates/nano224/best.pt",
+      "imgsz": 224,
+      "validation_macro_f1": 1.0,
+      "f1_drop": 0.0,
+      "acceptable": true
+    },
+    {
+      "candidate": "nano160",
+      "format": "onnx_fp32",
+      "path": "/content/dms_v6_20261111_154904_201330/yawn/candidates/nano160/model.onnx",
+      "checkpoint": "/content/dms_v6_20261111_154904_201330/yawn/candidates/nano160/best.pt",
+      "imgsz": 160,
+      "validation_macro_f1": 0.9954081095313323,
+      "f1_drop": 0.0,
+      "acceptable": true
+    }
+  ]
+}

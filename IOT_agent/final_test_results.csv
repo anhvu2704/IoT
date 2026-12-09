@@ -1,0 +1,11 @@
+task,candidate,format,accuracy,macro_f1,balanced_accuracy,n,metric_unit,units,unknown_units,evaluable_fraction,min_face_coverage,evaluation_protocols,subject_independent,valid_face_macro_f1
+behavior,small224,pytorch_fp32,0.8895705521472392,0.7618436718502227,0.739255785620681,2282.0,image,,,,,,,
+behavior,small224,onnx_fp32,0.8895705521472392,0.7618436718502227,0.739255785620681,2282.0,image,,,,,,,
+behavior,nano224,pytorch_fp32,0.8190184049079755,0.7106190487785261,0.6902043664377056,2282.0,image,,,,,,,
+behavior,nano224,onnx_fp32,0.8190184049079755,0.7106190487785261,0.6902043664377056,2282.0,image,,,,,,,
+vigilance,nano160,pytorch_fp32,0.7979919076876967,0.7904345485136886,,,image,6673.0,2.0,0.999700284729507,0.3,['perceptual_cluster_holdout_subjects_unverified'],False,0.7905563489339961
+vigilance,nano160,onnx_fp32,0.7979919076876967,0.7904345485136886,,,image,6673.0,2.0,0.999700284729507,0.3,['perceptual_cluster_holdout_subjects_unverified'],False,0.7905563489339961
+yawn,nano224,pytorch_fp32,0.995575221238938,0.9955744414200951,,,image,226.0,0.0,1.0,0.3,['perceptual_cluster_holdout_subjects_unverified'],False,0.9955744414200951
+yawn,nano224,onnx_fp32,0.995575221238938,0.9955744414200951,,,image,226.0,0.0,1.0,0.3,['perceptual_cluster_holdout_subjects_unverified'],False,0.9955744414200951
+yawn,nano160,pytorch_fp32,0.995575221238938,0.9955744414200951,,,image,226.0,0.0,1.0,0.3,['perceptual_cluster_holdout_subjects_unverified'],False,0.9955744414200951
+yawn,nano160,onnx_fp32,0.995575221238938,0.9955744414200951,,,image,226.0,0.0,1.0,0.3,['perceptual_cluster_holdout_subjects_unverified'],False,0.9955744414200951

@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.9954128440366973,
+  "macro_f1": 0.9954081095313323,
+  "units": 218,
+  "unknown_units": 0,
+  "evaluable_fraction": 1.0,
+  "min_face_coverage": 0.3,
+  "metric_unit": "image",
+  "evaluation_protocols": [
+    "perceptual_cluster_holdout_subjects_unverified"
+  ],
+  "subject_independent": false
+}

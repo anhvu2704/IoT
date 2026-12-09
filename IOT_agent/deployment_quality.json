@@ -1,0 +1,29 @@
+{
+  "tasks": {
+    "behavior": {
+      "model": "behavior/candidates/small224/model.onnx",
+      "metadata": "behavior/candidates/small224/metadata.json",
+      "hz": 2,
+      "window_s": 1,
+      "confirmation_s": 0.5,
+      "confidence": 0.65
+    },
+    "vigilance": {
+      "model": "vigilance/candidates/nano160/model.onnx",
+      "metadata": "vigilance/candidates/nano160/metadata.json",
+      "hz": 4,
+      "window_s": 5,
+      "confirmation_s": 2,
+      "confidence": 0.65
+    },
+    "yawn": {
+      "model": "yawn/candidates/nano224/model.onnx",
+      "metadata": "yawn/candidates/nano224/metadata.json",
+      "hz": 2,
+      "window_s": 1,
+      "confirmation_s": 0.5,
+      "confidence": 0.65
+    }
+  },
+  "note": "Demo temporal thresholds require labelled video validation."
+}

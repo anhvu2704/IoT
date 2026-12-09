@@ -1,0 +1,26 @@
+{
+  "classes": [
+    "not_yawn",
+    "yawn"
+  ],
+  "base_size": 320,
+  "imgsz": 224,
+  "preprocessing": "PIL EXIF transpose; RGB; ImageOps.pad to base_size, bilinear, RGB padding 114; resize to imgsz bilinear; float32 /255; NCHW for ONNX",
+  "checkpoint_sha256": "9683fd6960dc793f02b78764f72a13d010bb0857187b330c8e815f2087c6d67a",
+  "outputs": "softmax probabilities, not independently calibrated confidence",
+  "task_limit": "Independent image task outputs. Perceptual clusters do not prove identity independence. Yawn images are not temporal event annotations; validate on new people/camera.",
+  "validation_macro_f1": 1.0,
+  "artifacts": {
+    "onnx_fp32": {
+      "filename": "model.onnx",
+      "sha256": "e0c67d12417826fc3d567c6d02e1b58c8fa01ec453777d1505860135cb8ec12a"
+    }
+  },
+  "task": "yawn",
+  "roi": "face",
+  "face_detector": "YuNet 2023mar, 320x320 letterbox, confidence 0.7, margin 15%",
+  "evaluation_protocols": [
+    "perceptual_cluster_holdout_subjects_unverified"
+  ],
+  "subject_independent": false
+}

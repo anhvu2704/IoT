@@ -1,0 +1,13 @@
+{
+  "used_sources": [
+    "ddd",
+    "state_farm",
+    "yawn_eye"
+  ],
+  "source_count": 3,
+  "label_mode": "Provided image/folder labels; CSV manifests generated automatically.",
+  "excluded_optional_sources": {
+    "yawdd": "Requires manually verified interval labels; not used.",
+    "samdd": "Published RGB archive was invalid; not used."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "profile": "balanced",
+  "seed": 42,
+  "epochs": 10,
+  "experiments": {
+    "behavior": [
+      {
+        "name": "nano224",
+        "model": "yolo11n-cls.pt",
+        "imgsz": 224,
+        "batch": 32
+      },
+      {
+        "name": "small224",
+        "model": "yolo11s-cls.pt",
+        "imgsz": 224,
+        "batch": 24
+      }
+    ],
+    "vigilance": [
+      {
+        "name": "nano160",
+        "model": "yolo11n-cls.pt",
+        "imgsz": 160,
+        "batch": 64
+      }
+    ],
+    "yawn": [
+      {
+        "name": "nano160",
+        "model": "yolo11n-cls.pt",
+        "imgsz": 160,
+        "batch": 32
+      },
+      {
+        "name": "nano224",
+        "model": "yolo11n-cls.pt",
+        "imgsz": 224,
+        "batch": 32
+      }
+    ]
+  },
+  "datasets": {
+    "state_farm": [
+      "rightway11/state-farm-distracted-driver-detection",
+      1
+    ],
+    "ddd": [
+      "ismailnasri20/driver-drowsiness-dataset-ddd",
+      1
+    ],
+    "yawn_eye": [
+      "serenaraju/yawn-eye-dataset-new",
+      1
+    ]
+  },
+  "selection": "Validation image macro-F1, including missing face ROI as unknown for face tasks."
+}

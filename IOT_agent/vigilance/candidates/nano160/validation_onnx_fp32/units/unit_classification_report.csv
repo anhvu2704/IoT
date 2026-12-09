@@ -1,0 +1,6 @@
+,precision,recall,f1-score,support
+alert,1.0,1.0,1.0,2878.0
+drowsy,1.0,1.0,1.0,3229.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,6107.0
+weighted avg,1.0,1.0,1.0,6107.0

@@ -1,0 +1,27 @@
+{
+  "classes": [
+    "distracted",
+    "normal",
+    "phone"
+  ],
+  "base_size": 320,
+  "imgsz": 224,
+  "preprocessing": "PIL EXIF transpose; RGB; ImageOps.pad to base_size, bilinear, RGB padding 114; resize to imgsz bilinear; float32 /255; NCHW for ONNX",
+  "checkpoint_sha256": "ff94aff32a7de27c65f26f14a6ff35eae447da52e9c37360211ef90d0620ad06",
+  "outputs": "softmax probabilities, not independently calibrated confidence",
+  "task_limit": "Independent image task outputs. Perceptual clusters do not prove identity independence. Yawn images are not temporal event annotations; validate on new people/camera.",
+  "validation_macro_f1": 0.7884162836732428,
+  "artifacts": {
+    "onnx_fp32": {
+      "filename": "model.onnx",
+      "sha256": "8613e64e2da1de98b43a63b6bf2f0e6b04fc96d7b79e453c9803a7315d3d4def"
+    }
+  },
+  "task": "behavior",
+  "roi": "whole_frame",
+  "face_detector": "YuNet 2023mar, 320x320 letterbox, confidence 0.7, margin 15%",
+  "evaluation_protocols": [
+    "subject_holdout"
+  ],
+  "subject_independent": true
+}

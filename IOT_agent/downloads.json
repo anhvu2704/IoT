@@ -1,0 +1,26 @@
+[
+  {
+    "source": "state_farm",
+    "handle": "rightway11/state-farm-distracted-driver-detection",
+    "version": 1,
+    "method": "kagglehub",
+    "version_verified": true,
+    "folder": "/kaggle/input/state-farm-distracted-driver-detection"
+  },
+  {
+    "source": "ddd",
+    "handle": "ismailnasri20/driver-drowsiness-dataset-ddd",
+    "version": 1,
+    "method": "kagglehub",
+    "version_verified": true,
+    "folder": "/kaggle/input/driver-drowsiness-dataset-ddd"
+  },
+  {
+    "source": "yawn_eye",
+    "handle": "serenaraju/yawn-eye-dataset-new",
+    "version": 1,
+    "method": "kagglehub",
+    "version_verified": true,
+    "folder": "/kaggle/input/yawn-eye-dataset-new"
+  }
+]

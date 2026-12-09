@@ -1,0 +1,78 @@
+{
+  "behavior": [
+    {
+      "task": "behavior",
+      "name": "small224",
+      "model": "yolo11s-cls.pt",
+      "imgsz": 224,
+      "batch": 24,
+      "checkpoint": "/content/dms_v6_20261111_154904_201330/behavior/candidates/small224/best.pt",
+      "validation_macro_f1": 0.7884162836732428,
+      "validation_accuracy": 0.8184485006518905,
+      "train_minutes": 11.034563983183338,
+      "checkpoint_mb": 10.515880584716797,
+      "frame_validation_macro_f1": 0.7884162836732428,
+      "resource_proxy": 527644.82421875
+    },
+    {
+      "task": "behavior",
+      "name": "nano224",
+      "model": "yolo11n-cls.pt",
+      "imgsz": 224,
+      "batch": 32,
+      "checkpoint": "/content/dms_v6_20261111_154904_201330/behavior/candidates/nano224/best.pt",
+      "validation_macro_f1": 0.7341316150452503,
+      "validation_accuracy": 0.8376792698826597,
+      "train_minutes": 11.298944459200008,
+      "checkpoint_mb": 3.040294647216797,
+      "frame_validation_macro_f1": 0.7341316150452503,
+      "resource_proxy": 152549.82421875
+    }
+  ],
+  "vigilance": [
+    {
+      "task": "vigilance",
+      "name": "nano160",
+      "model": "yolo11n-cls.pt",
+      "imgsz": 160,
+      "batch": 64,
+      "checkpoint": "/content/dms_v6_20261111_154904_201330/vigilance/candidates/nano160/best.pt",
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "train_minutes": 21.548928659866686,
+      "checkpoint_mb": 3.038036346435547,
+      "frame_validation_macro_f1": 1.0,
+      "resource_proxy": 77773.73046875
+    }
+  ],
+  "yawn": [
+    {
+      "task": "yawn",
+      "name": "nano224",
+      "model": "yolo11n-cls.pt",
+      "imgsz": 224,
+      "batch": 32,
+      "checkpoint": "/content/dms_v6_20261111_154904_201330/yawn/candidates/nano224/best.pt",
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "train_minutes": 1.0863116898999883,
+      "checkpoint_mb": 3.038036346435547,
+      "frame_validation_macro_f1": 1.0,
+      "resource_proxy": 152436.51171875
+    },
+    {
+      "task": "yawn",
+      "name": "nano160",
+      "model": "yolo11n-cls.pt",
+      "imgsz": 160,
+      "batch": 32,
+      "checkpoint": "/content/dms_v6_20261111_154904_201330/yawn/candidates/nano160/best.pt",
+      "validation_macro_f1": 0.9954081095313323,
+      "validation_accuracy": 0.9954128440366973,
+      "train_minutes": 0.8861688992333256,
+      "checkpoint_mb": 3.038036346435547,
+      "frame_validation_macro_f1": 0.9954081095313323,
+      "resource_proxy": 77773.73046875
+    }
+  ]
+}
